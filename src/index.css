@@ -1,0 +1,9 @@
+:root{
+  --bg-black: #000000;
+  --bg-white: #FFFFFF; 
+}
+
+body{
+  margin: 0;
+  padding: 0;
+}
