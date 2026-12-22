@@ -2,7 +2,7 @@ import { useState } from 'react'
 import './contact.css'
 
 // replace these with your real details
-const EMAIL = 'jn92524@gmail.com'
+const EMAIL = 'joelbuilds.web@gmail.com'
 const SOCIALS = [
   { name: 'Instagram', link: 'https://instagram.com/yourhandle' },
   // { name: 'GitHub', link: 'https://github.com/yourhandle' },
