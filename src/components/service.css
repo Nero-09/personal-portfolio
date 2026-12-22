@@ -172,3 +172,79 @@
 @media (prefers-reduced-motion: reduce) {
   .service-row { opacity: 1; transform: none; transition: none; }
 }
+
+/* price note under the list */
+.price-section {
+  position: relative;
+  z-index: 1;
+  margin-top: 56px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.price-label {
+  margin: 0 0 14px;
+  font-family: 'Courier New', ui-monospace, monospace;
+  font-size: 0.8rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--s-silver-dark);
+}
+
+.price-values {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px 28px;
+}
+
+.price-npr,
+.price-usd {
+  font-weight: 800;
+  font-size: clamp(2rem, 5vw, 3.6rem);
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+
+.price-npr {
+  color: #fff;
+  font-size: 1.5rem;
+}
+
+.price-usd {
+  color: var(--s-silver-dark);
+  font-size: 1.5rem;
+}
+
+/* thin vertical divider between the two prices */
+.price-divider {
+  width: 1px;
+  height: 44px;
+  background: rgba(223, 226, 232, 0.3);
+}
+
+.price-text {
+  margin: 22px 0 0;
+  max-width: 460px;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--s-silver-dark);
+}
+
+.price-text a {
+  color: #fff;
+  text-decoration: none;
+  border-bottom: 1px solid var(--s-red);
+  transition: color 0.3s;
+}
+
+.price-text a:hover {
+  color: #e0202d;
+}
+
+@media (max-width: 600px) {
+  .price-divider { display: none; }
+}

@@ -5,8 +5,8 @@ import './contact.css'
 const EMAIL = 'jn92524@gmail.com'
 const SOCIALS = [
   { name: 'Instagram', link: 'https://instagram.com/yourhandle' },
-  { name: 'GitHub', link: 'https://github.com/yourhandle' },
-  { name: 'LinkedIn', link: 'https://linkedin.com/in/yourhandle' },
+  // { name: 'GitHub', link: 'https://github.com/yourhandle' },
+  { name: 'WhatsApp', link: 'https://wa.me/9779821859944' },
 ]
 
 export default function Contact() {
@@ -51,7 +51,7 @@ export default function Contact() {
       </ul>
 
       <footer className="contact-footer">
-        <p>&copy; 2026 Nero. Based in Nepal, working worldwide.</p>
+        <p>&copy; 2026 Joel. Based in Nepal, working worldwide.</p>
         <a href="#top" onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }) }}>
           Back to top &#8593;
         </a>

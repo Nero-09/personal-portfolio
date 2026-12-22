@@ -72,17 +72,18 @@ export default function Hero() {
       </div>
 
       <div className="hero-main">
-        <h1 className="hero-title">
-          <span className="line">I BUILD</span>
-          <span className="line accent">SHARP</span>
-          <span className="line">WEBSITES</span>
-        </h1>
+      <h1 className="hero-title">
+        <span className="line">YOU</span>
+        <span className="line">CLOSE.</span>
+        <span className="line accent">IT STAYS OPEN.</span>
+      </h1>
 
         <div className="hero-bottom">
           <p className="hero-text">
-            Hi, I'm Joel. Fast, clean websites that look sharp and work properly.
+            At 11 at night, your shop is closed. Your website just told a customer what you sell and how to reach you. I'm Joel and I build websties.
           </p>
           <a href="#projects" className="hero-btn">View my work</a>
+          <a href="#contact" className="hero-btn">Start a project</a>
         </div>
       </div>
 

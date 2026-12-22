@@ -4,7 +4,7 @@ import './service.css'
 const SERVICES = [
   {
     name: 'Web Design',
-    description: 'Distinctive, user-focused designs that make a strong first impression.',
+    description: 'User friendly design built to earn your customer trust.',
   },
   {
     name: 'Web Development',
@@ -69,6 +69,23 @@ export default function Services() {
           </a>
         ))}
       </div>
+
+      {/* price note under the list */}
+      <div className="price-section">
+        <p className="price-label">Websites start from</p>
+
+        <div className="price-values">
+          <span className="price-npr">Npr 20,000</span>
+          <span className="price-divider" aria-hidden="true"></span>
+          <span className="price-usd">$150</span>
+        </div>
+
+        <p className="price-text">
+          The final quote depends on the number of pages and features.
+          <a href="#contact"> Get a quote &#8599;</a>
+        </p>
+      </div>
+
     </section>
   )
 }

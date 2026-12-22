@@ -64,8 +64,8 @@ export default function Projects() {
       <p className="projects-label">Selected work</p>
 
       <h2 className="projects-title">
-        Four projects,
-        <span>built sharp.</span>
+        Projects that,
+        <span>Completes the task.</span>
       </h2>
 
       <div className="projects-grid">
