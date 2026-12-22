@@ -65,7 +65,7 @@ export default function Projects() {
 
       <h2 className="projects-title">
         Projects that,
-        <span>Completes the task.</span>
+        <span>Complete the task.</span>
       </h2>
 
       <div className="projects-grid">

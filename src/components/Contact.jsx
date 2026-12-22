@@ -4,7 +4,7 @@ import './contact.css'
 // replace these with your real details
 const EMAIL = 'joelbuilds.web@gmail.com'
 const SOCIALS = [
-  { name: 'Instagram', link: 'https://instagram.com/yourhandle' },
+  { name: 'Instagram', link: 'https://www.instagram.com/joelbuilds.web' },
   // { name: 'GitHub', link: 'https://github.com/yourhandle' },
   { name: 'WhatsApp', link: 'https://wa.me/9779821859944' },
 ]
