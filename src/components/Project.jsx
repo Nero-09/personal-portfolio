@@ -3,7 +3,7 @@ import './project.css'
 
 const PLACEHOLDER = 'https://restaurant-website-mu-six.vercel.app/'
 const MUSIC_ACADEMY = 'https://dynamic-music-academy.vercel.app/'
-const CREED = 'https://creded-three.vercel.app/'
+const CREED = 'https://nero-09-creedofficialwebsite.vercel.app/'
 
 // change title, tag, link and image for each project when you have the real ones
 const PROJECTS = [
